@@ -1,84 +1,13 @@
 {
-  "contributions": 356,
+  "contributions": 615,
   "all_time_contributions": 928,
-  "commits": 356,
+  "commits": 169,
   "longest_streak": 9,
   "days": [
     0,
     0,
     0,
     0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    2,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    7,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     1,
     0,
     0,
@@ -130,7 +59,7 @@
     0,
     0,
     0,
-    2,
+    0,
     0,
     0,
     0,
@@ -279,7 +208,7 @@
     0,
     0,
     0,
-    1,
+    0,
     2,
     0,
     0,
@@ -367,31 +296,102 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    14,
+    2,
+    4,
+    5,
+    0,
+    0,
+    0,
+    0,
+    23,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    23,
+    3,
+    0,
+    8,
+    21,
+    1,
+    0,
+    11,
+    15,
+    53,
+    29,
+    11,
+    20,
+    29
   ],
-  "repos": 34,
-  "stars": 85,
-  "followers": 22,
+  "repos": 37,
+  "stars": 83,
+  "followers": 18,
   "langs": [
     [
+      "Jupyter Notebook",
+      76.7
+    ],
+    [
       "TypeScript",
-      57.1
+      16.4
     ],
     [
       "Python",
-      19.0
-    ],
-    [
-      "Jupyter Notebook",
-      14.3
-    ],
-    [
-      "TeX",
-      4.8
+      6.3
     ],
     [
       "JavaScript",
-      4.8
+      0.5
+    ],
+    [
+      "TeX",
+      0.2
     ]
   ],
   "merged": [
@@ -400,14 +400,14 @@
       "number": 24414,
       "title": "fix(core): use dynamic CLI version for IDE client instead of hardcoded '1.0.0'",
       "url": "https://github.com/google-gemini/gemini-cli/pull/24414",
-      "stars": 107477
+      "stars": 110487
     },
     {
       "repo": "openlit/openlit",
       "number": 579,
       "title": "Fix Close button color in Dark Theme (#574)",
       "url": "https://github.com/openlit/openlit/pull/579",
-      "stars": 2867
+      "stars": 3192
     },
     {
       "repo": "RocketChat/GSoC-Community-Hub",
@@ -419,77 +419,67 @@
   ],
   "open_external": 7,
   "opened": 14,
+  "updated_at": "2026-12-31",
   "articles": [
     {
       "title": "Practical Loop Engineering: Goals, Loops, and Not Delegating Judgment",
       "slug": "practical-loop-engineering",
-      "date": "2026-08-14",
-      "minutes": 6,
-      "url": "https://kishanbuild.com/blog/practical-loop-engineering"
+      "url": "https://kishanbuild.com/blog/practical-loop-engineering",
+      "minutes": 6
     },
     {
       "title": "Software Factories, Light and Dark",
       "slug": "software-factories",
-      "date": "2026-07-20",
-      "minutes": 5,
-      "url": "https://kishanbuild.com/blog/software-factories"
+      "url": "https://kishanbuild.com/blog/software-factories",
+      "minutes": 5
     },
     {
       "title": "The Agent-Era Career: Choosing What Matters When Code Is Cheap",
       "slug": "career-advice-age-of-agents",
-      "date": "2026-07-06",
-      "minutes": 4,
-      "url": "https://kishanbuild.com/blog/career-advice-age-of-agents"
+      "url": "https://kishanbuild.com/blog/career-advice-age-of-agents",
+      "minutes": 4
     },
     {
       "title": "Loop Engineering: Designing Systems That Prompt Your Agents",
       "slug": "loop-engineering",
-      "date": "2026-06-07",
-      "minutes": 4,
-      "url": "https://kishanbuild.com/blog/loop-engineering"
+      "url": "https://kishanbuild.com/blog/loop-engineering",
+      "minutes": 4
     },
     {
       "title": "Agent Skills: Encoding Senior Engineering Discipline Into Workflows",
       "slug": "agent-skills",
-      "date": "2026-05-03",
-      "minutes": 4,
-      "url": "https://kishanbuild.com/blog/agent-skills"
+      "url": "https://kishanbuild.com/blog/agent-skills",
+      "minutes": 4
     },
     {
       "title": "Agent Harness Engineering: Why the Scaffolding Beats the Model",
       "slug": "agent-harness-engineering",
-      "date": "2026-04-19",
-      "minutes": 3,
-      "url": "https://kishanbuild.com/blog/agent-harness-engineering"
+      "url": "https://kishanbuild.com/blog/agent-harness-engineering",
+      "minutes": 3
     },
     {
       "title": "The 80% Problem in Agentic Coding",
       "slug": "the-80-problem-in-agentic-coding",
-      "date": "2026-01-28",
-      "minutes": 3,
-      "url": "https://kishanbuild.com/blog/the-80-problem-in-agentic-coding"
+      "url": "https://kishanbuild.com/blog/the-80-problem-in-agentic-coding",
+      "minutes": 3
     },
     {
       "title": "How to Write a Good Spec for AI Agents",
       "slug": "how-to-write-a-good-spec-for-ai-agents",
-      "date": "2026-01-19",
-      "minutes": 4,
-      "url": "https://kishanbuild.com/blog/how-to-write-a-good-spec-for-ai-agents"
+      "url": "https://kishanbuild.com/blog/how-to-write-a-good-spec-for-ai-agents",
+      "minutes": 4
     },
     {
       "title": "Code Review in the Age of AI: Proof Over Vibes",
       "slug": "code-review-in-the-age-of-ai",
-      "date": "2026-01-05",
-      "minutes": 3,
-      "url": "https://kishanbuild.com/blog/code-review-in-the-age-of-ai"
+      "url": "https://kishanbuild.com/blog/code-review-in-the-age-of-ai",
+      "minutes": 3
     },
     {
       "title": "MCP: What It Is and Why It Matters",
       "slug": "mcp-what-it-is-and-why-it-matters",
-      "date": "2025-03-27",
-      "minutes": 3,
-      "url": "https://kishanbuild.com/blog/mcp-what-it-is-and-why-it-matters"
+      "url": "https://kishanbuild.com/blog/mcp-what-it-is-and-why-it-matters",
+      "minutes": 3
     }
-  ],
-  "updated_at": "2026-10-21"
+  ]
 }
