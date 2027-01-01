@@ -7,7 +7,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -367,7 +366,8 @@
     29,
     11,
     20,
-    29
+    29,
+    0
   ],
   "repos": 37,
   "stars": 83,
@@ -400,7 +400,7 @@
       "number": 24414,
       "title": "fix(core): use dynamic CLI version for IDE client instead of hardcoded '1.0.0'",
       "url": "https://github.com/google-gemini/gemini-cli/pull/24414",
-      "stars": 110487
+      "stars": 110500
     },
     {
       "repo": "openlit/openlit",
@@ -419,7 +419,7 @@
   ],
   "open_external": 7,
   "opened": 14,
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "articles": [
     {
       "title": "Practical Loop Engineering: Goals, Loops, and Not Delegating Judgment",
