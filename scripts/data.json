@@ -6,7 +6,6 @@
   "days": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -367,6 +366,7 @@
     11,
     20,
     29,
+    0,
     0
   ],
   "repos": 37,
@@ -400,14 +400,14 @@
       "number": 24414,
       "title": "fix(core): use dynamic CLI version for IDE client instead of hardcoded '1.0.0'",
       "url": "https://github.com/google-gemini/gemini-cli/pull/24414",
-      "stars": 110500
+      "stars": 110529
     },
     {
       "repo": "openlit/openlit",
       "number": 579,
       "title": "Fix Close button color in Dark Theme (#574)",
       "url": "https://github.com/openlit/openlit/pull/579",
-      "stars": 3192
+      "stars": 3195
     },
     {
       "repo": "RocketChat/GSoC-Community-Hub",
@@ -419,7 +419,7 @@
   ],
   "open_external": 7,
   "opened": 14,
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "articles": [
     {
       "title": "Practical Loop Engineering: Goals, Loops, and Not Delegating Judgment",
